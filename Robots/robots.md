@@ -1,9 +1,3 @@
----
-notion_id: 442ec04b10af8047be1ec613c29eb530
-title: "Robots"
----
-
-Weaponization
 
 # Начало
 
